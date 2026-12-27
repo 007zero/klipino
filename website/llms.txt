@@ -6,7 +6,7 @@
 
 It works with any keyboard. Open Quick copy from the Quick Settings tile, notification or app icon to copy a saved entry. With the recorder connected, it can also paste into compatible fields. The text selection menu can replace selected words. The home screen widget copies with one tap.
 
-You can search saved texts, give them titles, pin them and file them in folders. The history limit starts at 5,000 texts. Pinned and filed texts are exempt from it. Text that an app marks as sensitive, such as a password, is saved and marked with a lock. Settings let you hide it, leave it out of search, delete it after a set time or skip it. Any sensitive text deletion timer still applies in folders. The widget and notifications never show sensitive text. Full backups are encrypted with your password and carry your history and settings to a new phone. You can search Settings by name. The code is under the GNU General Public License, version 3 only.
+You can search saved texts, give them titles, pin them and file them in folders. The history limit starts at 5,000 texts. Pinned and filed texts are exempt from it. Klipino encrypts clipboard history locally using AES-256-GCM and Android Keystore. On a new install, sensitive text appears in history and search results with a lock icon. In Settings → Privacy, you can hide it, exclude it from search, set a deletion timer or skip it entirely. No internet permission, telemetry or cloud storage. Any sensitive text deletion timer still applies in folders. The widget and notifications never show sensitive text. Full backups are encrypted with your password and carry your history and settings to a new phone. You can search Settings by name. The code is under the GNU General Public License, version 3 only.
 
 ## On the website
 

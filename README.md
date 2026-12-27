@@ -142,9 +142,9 @@ Search Settings for a word like **widget**, **colour** or **updates**. Tap a res
 
 **Your history stays on your phone.** Klipino encrypts text and pictures with AES-256-GCM and protects the key with Android Keystore. There is no account.
 
-**Sensitive text is saved and searchable by default.** A lock identifies entries marked sensitive by the source app. The widget, notifications and lock screen never show them. Some apps don’t mark passwords.
+**Klipino encrypts your clipboard history on your device.** On a new install, sensitive text appears in history and search results with a lock icon. In Settings → Privacy, you can hide it, exclude it from search, set a deletion timer or skip it entirely. Sensitive entries never appear on widgets, in notifications or on the lock screen. Some apps don’t mark passwords as sensitive. You can exclude those apps or pause recording.
 
-In **Settings → Privacy** you can hide sensitive text, exclude it from search, set a deletion timer or skip it entirely. Skipping also deletes previously saved sensitive entries, including pinned and filed ones. Older installations that hid sensitive text keep it hidden.
+Turning on **Skip passwords and other sensitive text** also deletes existing sensitive entries, including those pinned or in folders. Your existing privacy preferences stay unchanged after an update.
 
 **App lock** can lock history as soon as you leave or after one or five minutes. You can block screenshots and hide the preview in Recents.
 
@@ -224,7 +224,7 @@ With **Automatic recovery** and **Resume after reboot** on, Klipino can reconnec
 
 Open **⋮ → Backup & export**.
 
-- **Create backup** saves your history, folders, colours and transferable settings. Pictures and sensitive text are included by default. Keep the password safe. It can’t be recovered.
+- **Create backup** saves your history, folders, colours and transferable settings. Password-protected backups include pictures and sensitive text by default. You can exclude either independently. Keep the password safe. It can’t be recovered.
 - **Back up automatically** saves changes once a day and keeps the last seven files. Deleting an entry doesn’t remove it from older backups.
 - **Export** creates a readable TXT, CSV or JSON file. Hold a text, select the entries you want and choose **More → Export** to save just those. Plain exports contain text only and leave out sensitive entries unless you opt in each time.
 - **Restore or import** lets you preview the contents before you confirm. Sensitive entries are counted but never displayed in the preview.
@@ -306,7 +306,7 @@ Unlock the phone. With **Automatic recovery** and **Resume after reboot** on, re
 <summary><b>What does it not save?</b></summary>
 <br>
 
-Text over 64 KiB, a copy that holds several texts at once, and anything that is neither text nor a picture (up to 10 pictures copied together are kept). Sensitive text, if you turn on skipping it. Copies made in apps you chose not to record from and, while any app is on that list, copies whose app Android doesn't name. Copies made while recording is paused. New copies while pinned entries and entries in folders fill all the room Klipino can use: it then says **History is full** and deletes nothing. Not every app marks passwords as sensitive, so pause recording when that matters.
+Text over 64 KiB, a copy that holds several texts at once, and anything that is neither text nor a picture (up to 10 pictures copied together are kept). Sensitive text, if you turn on skipping it. Copies made in apps you chose not to record from and, while any app is on that list, copies whose app Android doesn't name. Copies made while recording is paused. New copies while pinned entries and entries in folders fill all the room Klipino can use: it then says **History is full** and deletes nothing. Some apps don’t mark passwords as sensitive. You can exclude those apps or pause recording.
 
 </details>
 
