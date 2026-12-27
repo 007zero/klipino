@@ -22,7 +22,7 @@
 
 <p align="center">
   <a href="https://github.com/saroo98/klipino/releases/latest/download/Klipino.apk"><img src="docs/readme/download.svg" height="48" alt="Download the latest Klipino APK for Android 11 or newer"></a>
-  &nbsp;
+  <a href="https://f-droid.org/en/packages/app.klipino/"><img src="website/img/get-it-on-f-droid.svg" height="73" alt="Get Klipino on F-Droid"></a>
   <a href="https://saroo98.github.io/klipino/#demo"><img src="docs/readme/demo.svg" height="48" alt="Try the interactive demo"></a>
 </p>
 
@@ -162,12 +162,13 @@ The full security model, including what encryption does not protect against, is 
 
 ## Get Klipino
 
-**[Download the latest APK](https://github.com/saroo98/klipino/releases/latest/download/Klipino.apk)** · [All releases](https://github.com/saroo98/klipino/releases) · [Verify the signature](VERIFICATION.md)
+**[Download the latest APK](https://github.com/saroo98/klipino/releases/latest/download/Klipino.apk)** · [Get it on F-Droid](https://f-droid.org/en/packages/app.klipino/) · [All releases](https://github.com/saroo98/klipino/releases) · [Verify the signature](VERIFICATION.md)
 
 **You need** Android 11 or newer, the phone's main profile (work profiles are not supported) and a helper that supports Shizuku API 13 or newer and UserService in shell mode. Choose [Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next) (recommended), Shizuku or a compatible app. Start it with wireless debugging or from a computer. On a rooted phone you can use Sui with Shell mode instead.
 
 ### Updates
 
+- **F-Droid** Use the F-Droid client to install updates for [Klipino](https://f-droid.org/en/packages/app.klipino/).
 - **GitHub** Open **Settings → About → Updates on GitHub** in Klipino or visit the [latest release](https://github.com/saroo98/klipino/releases/latest). Install `Klipino.apk` over your current Klipino. If Android asks you to uninstall first, stop and check the [signing certificate](VERIFICATION.md).
 - **Release alerts** On the [repository](https://github.com/saroo98/klipino), choose **Watch → Custom → Releases** and apply your selection. Your GitHub notification preferences control delivery.
 - **On your phone** Klipino only opens the release page when you ask. It never checks for updates in the background. Open it once after updating and check that it says **Recording**.
@@ -255,7 +256,7 @@ Klipino was called ClipHistory up to version 1.4.9, with the app id `app.cliphis
 3. Open ClipHistory and copy the entries you need, one at a time. Check them in Klipino. For anything missing, use **New note** in Klipino and paste it there.
 4. Make an [encrypted backup](#backup-export-and-moving-to-a-new-phone) before removing ClipHistory. Uninstalling the old app deletes its history.
 
-The old F-Droid listing cannot install Klipino as an update. [Follow the Klipino submission](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/63481). Start with the [latest Klipino release](https://github.com/saroo98/klipino/releases/latest).
+ClipHistory can’t update to Klipino in place. Install [Klipino on F-Droid](https://f-droid.org/en/packages/app.klipino/) or get the [latest APK on GitHub](https://github.com/saroo98/klipino/releases/latest).
 
 </details>
 
